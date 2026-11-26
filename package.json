@@ -1,5 +1,5 @@
 {
   "scripts": {
-    "build": "mdbook build", 
+    "build": "mdbook build"
   }
 }
