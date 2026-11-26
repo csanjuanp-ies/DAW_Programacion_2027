@@ -1,3 +1,5 @@
+![](img/00_Portada.png)
+
 # Introducción
 ## Origen de la informática
 La historia del ordenador se remonta a las primeras reglas de cálculo y a las primeras máquinas diseñadas para facilitarle al ser humano la tarea de la aritmética. El ábaco, por ejemplo, fue un importante adelanto en la materia, creado alrededor de 4.000 a. C.

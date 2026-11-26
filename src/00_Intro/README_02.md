@@ -13,4 +13,65 @@ Ante esta limitación, he decidido crear este manual usando tanto código Python
 Pasemos a configurar los entornos necesarios para ambos lenguajes, así como el IDE correspondiente.
 
 ## Python
+La instalación de Python la realizaremos usando las fuentes originales [Python](https://www.python.org). En la sección de Descargas encontraremos los enlaces para nuestro SSOO, lo único a tener en cuenta es no usar una versión inicial (15.0) por seguridad, se puede dar el caso que contengan errores iniciales. Para este curso la versión mínima es **3.12**.
+
+> Nota: Si usamos Windows, podemos instalar un gestor de versiones **Python install manager** o Python directamente. Recomiendo usar el paquete directamente, no el gestor de versionas ya que no es necesario.
+
+![Versiones de Python](img/03_Python.png)
+
+Para finalizar comprobaremos que está todo correcto:
+```cmd
+$>python --version
+Python 3.14.7
+```
+
+### Ejemplo de prueba
+Creamos el fichero **HolaMundo.py** en cualquier directorio, dentro escribimos:
+```code
+print("Hola Mundo")
+```
+
+Ejecutamos el fichero desde el terminal:
+```code
+$python .\HolaMundo.py
+Hola Mundo
+```
+
 ## TypeScript
+TypeScript se ha consolidado como el estándar de facto para el desarrollo web profesional. Es un superconjunto tipado de JavaScript desarrollado por Microsoft que permite detectar errores antes de ejecutar el código, facilitando el mantenimiento y la escalabilidad de aplicaciones complejas tanto en el navegador como en el servidor.
+
+TypeSscript no existe como lenguaje actualmente, tiene que ser "transpilado" (pasado, convertido) a JavaScript. Para este proceso, hay que instalar las herramientas necesarias.
+
+- Instalación de Nodejs. Este paso es imprescindible, hay que descargar e instalar nodejs, se recomienda usar la última versiònb LST [NodeJs](https://www.nodejs.org). 
+- Instalación de las herramientas de transpilación. 
+ >npm install -g typescript @types/node
+- Comprobación que está todo correcto
+
+```cmd
+$>tsc --version
+Version 7.0.2
+```
+
+### Ejemplo de prueba
+Creamos el fichero **HolaMundo.ts** en cualquier directorio, dentro escribimos:
+```code
+console.log("Hola Mundo");
+```
+
+Ejecutamos el fichero desde el terminal:
+```code
+$tsc .\HolaMundo.ts
+$node .\HolaMundo.js
+Hola Mundo
+```
+
+El proceso de TypeScript lleva dos partes, primero convertimos a JavaScript (tsc) y después ejecutamos el código (node). En este curso no vamos a utilizar el navegador para la ejecución de código JavaScript ya que implicaría la creación también de un fichero html para usarlo.
+
+## IDE (Entorno integrado de desarrollo)
+El uso de un entorno de desarrollo para este curso no es imprescindible, es recomendable, pero podemos utilizar las herramientas integradas o incluso el bloc de notas directamente. Si optamos por usar un IDE:
+- **Python**: El IDE más usado es PyCharm de JetBrains, también tiene un buen soporte cualquier versión basada en VS Code de Microsoft.
+- **TypeScript**. El IDE más usado es VS Code, siendo también una buena opción WebStorm de JetBrians.
+
+A la hora de elegir, al final es más una apreciación personal que funcional ya que tanto la gama de JetBrains, VSCode, o cualquier otro nos proporcionará todas las herramientas necesarias para una buena experiencia.
+
+> En este curso utilizaré la gama de IDEs de JetBrains, en su versión Open Source, sin necesidad de licencia profesional. Pero se puede elegir el que queramos.
