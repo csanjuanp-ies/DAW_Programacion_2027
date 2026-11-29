@@ -68,6 +68,7 @@ En última instancia, independientemente del lenguaje utilizado, el algoritmo de
 
   ![Tipos de lenguaje](img/01_TiposLenguajes.png)
   ![Tipos de lenguaje](img/02_EjecucionCodigoPython.png)
+  ![Tipos de lenguaje](img/02_EjecucionCodigoTS.png)
 
 </div>
 

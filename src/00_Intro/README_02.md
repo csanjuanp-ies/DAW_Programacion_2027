@@ -107,3 +107,101 @@ El uso de un entorno de desarrollo para este curso no es imprescindible, es reco
 A la hora de elegir, al final es más una apreciación personal que funcional ya que tanto la gama de JetBrains, VSCode, o cualquier otro nos proporcionará todas las herramientas necesarias para una buena experiencia.
 
 > En este curso utilizaré VS Code. Pero se puede elegir el que queramos.
+
+## Ejecución del primer programa
+
+### Ejemplo Python
+
+Vamos a crear nuestro primer programa para familiarizarnos con todos los procedimientos.
+
+Creamos un nuevo fichero llamado **Ejemplo.py** y añadimos el código siguiente:
+
+> Ejemplo.py
+
+```code
+print("Prueba de entrada")
+
+num1 = int(input("Primer Valor:"))
+num2 = int(input("Segundo Valor:"))
+
+print("La suma es:", str(num1 + num2))
+
+```
+
+Tras la ejecución (Parte superior del IDE botón de ejecución, triangulo)
+
+<div style="text-align: center;">
+
+![Ejemplo Python](img/05_EjemploPy.png)
+
+</div
+>
+El código explicado:
+
+- print("Prueba de entrada"). Muestra por pantalla un texto.
+- num1 = int(input("Primer Valor:")). Crea una variable llamada num1 y le asigna el valor entero que el usuario introduzca por teclado, si no puede convertirlo dará error.
+- num2 = int(input("Segundo Valor:")). Similar pero llamada num2.
+- print("La suma es:", str(num1 + num2)). Imprime un texto y el resultado de la operación de sumar las dos variables.
+
+### Ejemplo TypeScript
+
+Para TS conlleva un poco más de trabajo, pero nada importante, lo primero instalar las dependencias a través de un terminal en el raíz del proyecto.
+
+```bash
+$npm i --save-dev @types/node
+```
+
+Asegurarse que copiamos el fichero **tsconfig.json** de las fuentes también al raíz del proyecto, y que añadimos al fichero .gitignore **node_modules**.
+
+Creamos el fichero fuente:
+
+> Ejemplo.ts
+
+```code
+import * as readline from "node:readline/promises";
+import { stdin as input, stdout as output } from "node:process";
+
+const rl = readline.createInterface({ input, output });
+
+const num1: number = Number(await rl.question("Primer Valor:"));
+const num2: number = Number(await rl.question("Segundo Valor:"));
+
+console.log("La suma es:", num1 + num2);
+
+rl.close();
+
+```
+
+Ejecutamos ...
+
+```bash
+$tsc
+$node src/00_Intro/src/Ejemplo.js
+```
+
+Resultado:
+<div style="text-align: center;">
+
+![Ejemplo Python](img/06_EjemploTs.png)
+
+</div>
+
+El código explicado:
+
+- import ... Se añaden al proyecto algunas librerías necesarias para leer de consola.
+- const rl. Creamos la capacidad de leer de consola.
+- const num1: number = Number(await rl.question("Primer Valor:"));. Leemos un valor de la consola y lo convertimos a núnmero. En num1 se almacena dicho valor.
+- console.log("La suma es:", num1 + num2);. Imprimimos en el terminal el resultado.
+- rl.close(). Liberamos recursos.
+
+> Nota: Parece que Typescript ha necesitado más elaboración que Python, pero es porque hay que definir el entorno de ejecución del lenguaje, y puede ser tanto un navegador como nodejs, lo que es nuestro caso.
+
+### Depuración online
+
+Una herramienta muy útil es la depuración. Nuestro IDE nos facilita dicha labor a través de ventanas, pero no presenta una visualización clara de los datos. Podemos usar [Python Tutor](https://pythontutor.com/) como herramienta visual tanto para depurar código Python como JavaScript.
+
+<div style="text-align: center;">
+
+![Python tutor](img/07_Pythontutor.png)
+
+</div>

@@ -1,5 +1,8 @@
 {
   "scripts": {
     "build": "mdbook build"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11"
   }
 }
